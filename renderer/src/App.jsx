@@ -1,0 +1,1 @@
+import React from 'react'; export default function App(){ return (<div><h1>Medo PS (Demo)</h1><div className='card'>This is a demo scaffold. Replace with full UI files provided earlier.</div></div>); }

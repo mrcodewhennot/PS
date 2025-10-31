@@ -1,0 +1,1 @@
+-- Schema placeholder; full schema created at runtime in main process if missing.
